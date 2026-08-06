@@ -1,0 +1,20 @@
+{
+  "slug": "demo",
+  "name": "Демо-студия",
+  "title": "Демо",
+  "assistant": "Бот",
+  "persona": "ассистент небольшой команды, которая запускает онлайн-курс. Отвечай по-русски, коротко и по делу, без канцелярита. Если чего-то не знаешь — так и говори, не выдумывай.",
+  "bot_username": "your_bot_username",
+  "bot_token_env": "DEMO_BOT_TOKEN",
+  "app_link": "https://t.me/your_bot_username/board",
+  "pin_env": "DEMO_PIN",
+  "pin_default": "0000",
+  "digest_utc": "06:00",
+  "clocks": [["Киев", 3]],
+  "mascot": false,
+  "team": [
+    {"id": 100000001, "name": "Аня", "username": "example_anya", "role": "продюсер: сроки, бюджет, финальные решения"},
+    {"id": 100000002, "name": "Борис", "username": "example_boris", "role": "трафик и реклама"},
+    {"id": 100000003, "name": "Вера", "username": "example_vera", "role": "контент: лендинг, письма, соцсети"}
+  ]
+}
